@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <!-- Configuraciones existentes -->
+    <key>CFBundleName</key>
+    <string>geolocator_app</string>
+    
+    <!-- Permisos de ubicación -->
+    <key>NSLocationWhenInUseUsageDescription</key>
+    <string>Esta aplicación necesita acceso a tu ubicación para mostrarte en el mapa.</string>
+    
+    <key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+    <string>Esta aplicación necesita acceso a tu ubicación para funcionar correctamente.</string>
+    
+    <key>NSLocationAlwaysUsageDescription</key>
+    <string>Esta aplicación necesita acceso constante a tu ubicación.</string>
+    
+    <!-- Otras configuraciones necesarias -->
+    <key>io.flutter.embedded_views_preview</key>
+    <true/>
+</dict>
+</plist>
